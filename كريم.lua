@@ -1177,43 +1177,43 @@ local skins = {
 
 
 local eve_searchs = {
-    ["Event 53"] = {
-        name = "الميراث الغامض",
+    ["Event 54"] = {
+        name = "جزيرة الهلاك",
         code = {
-            [1] = "65537;1886930212;1953064037;1601073001;808466227;3355999::188",
-            [2] = "1886930212;1953064037;1601073001;808466227;3355999;1785488400;1787302800::49"
+            [1] = "65537;1886930212;1953064037;1601073001;808466483;3421535::188",
+            [2] = "1886930212;1953064037;1601073001;808466483;3421535;1787302800;1789117200::49"
         },
         refine = {
-            [1] = "1886930212;1953064037;1601073001;808466227;3355999",
-            [2] = "1785488400;1787302800"
+            [1] = "1886930212;1953064037;1601073001;808466483;3421535",
+            [2] = "1787302800;1789117200"
         },
-        id = 53
+        id = 54
     },
 
-    ["Event 52"] = {
-        name = "دمعة أثينا",
+    ["Event 55"] = {
+        name = "ضيف من الفضاء",
         code = {
-            [1] = "65537;1886930212;1953064037;1601073001;808466227;3290463::188",
-            [2] = "1886930212;1953064037;1601073001;808466227;3290463;1783674000;1785488400::49"
+            [1] = "65537;1886930212;1953064037;1601073001;808466483;3487071::188",
+            [2] = "1886930212;1953064037;1601073001;808466483;3487071;1789117200;1790931600::49"
         },
         refine = {
-            [1] = "1886930212;1953064037;1601073001;808466227;3290463",
-            [2] = "1783674000;1785488400"
+            [1] = "1886930212;1953064037;1601073001;808466483;3487071",
+            [2] = "1789117200;1790931600"
         },
-        id = 52
+        id = 55
     },
 
-    ["Event 53"] = {
-        name = "الميراث الغامض",
+    ["Event 56"] = {
+        name = "لا يوجد حتى الان",
         code = {
-            [1] = "65537;1886930212;1953064037;1601073001;808466227;3355999::188",
-            [2] = "1886930212;1953064037;1601073001;808466227;3355999;1785488400;1787302800::49"
+            [1] = "65537;1886930212;1953064037;1601073001;808466739;3552607::188",
+            [2] = "1886930212;1953064037;1601073001;808466739;3552607;1790931600;1792746000::49"
         },
         refine = {
-            [1] = "1886930212;1953064037;1601073001;808466227;3355999",
-            [2] = "1785488400;1787302800"
+            [1] = "1886930212;1953064037;1601073001;808466739;3552607",
+            [2] = "1790931600;1792746000"
         },
-        id = 53
+        id = 56
     }
 }
 
@@ -1284,6 +1284,7 @@ local resources = {
             {name = "🔩معزز المثقاب(معزز داخلي)", Code = {1211329824,2053730927,1635020399,1852394604,295108709,120}},
             {name = "🧰معزز الثقل(معزز داخلي)", Code = {1446210844,1769239141,1282171235,6647401,295108709,120}},
             {name = "🌀معزز المروحة(معزز داخلي)", Code = {1379101974,1969779557,1701602918,6647296,295108709,120}},
+            {name = "❤️ قلوب المطابقة بوقت", Code = {1668571469,1766601576,1853122663,1114074729,1953722223,1718511967,1701669204}},
             {name = "✌🏻 المضاعف الاصفر( ×2)", Code = {1835619372,1850041445,2037672308,1635214674,1816224882,3299436}},
             {name = "✌🏻 المضاعف البنفسج( ×2)", Code = {1701669204,1953383780,1383691369,1918990181,1819033956,1950429784,1886217588,29556}, Level=30, isPointer=true}
         }
@@ -1342,7 +1343,7 @@ local resources = {
            {name = "🪣 طلاء أحمر", Code = {1767993366,1699902574,1952533860,0,0,0}},
            {name = "🔨 مطرقة", Code = {1835100178,1299342701,29793,0,0,0}},
            {name = "📌 مسمار", Code = {1767992846,1952533868,0,0,0,0}},
-           {name = "منشار كهربائي 🪚🔌", Code = {1869759002,1113946734,1768713333,28271,0,0 }},
+           {name = "منشار كهربائي 🪚🔌", Code = {2003791888,1634955877,119,0,0,0 }},
            {name = "مثقاب 🪛 ", Code = {1769104394,27756,0,0,0,0}},
            {name = "مطرقة ثاقبة 🔨⚙️", Code = {1667328532,1835100267,7497069,0,0,0}},
            {name = "معول ⛏️", Code = {1667854344,107,0,0,0,0}},
@@ -1372,10 +1373,13 @@ local resources = {
     },
     
     {
-        section = "🏕️الشونة والبناء🏗️",
+        section = "🏕️الشونة وتقليل الوقت⏰️",
         items = {
             {name = "🏕️ زيادة حجم الشونة المؤقت", Code = {1113542739,1953722223,1919906899,1130719073,1667330145,7959657}, Level=23, isPointer=true},
-            {name = "🏗️ تسريع وقت البناء", Code = {1113542739,1953722223,1701146707,1114658148,1684826485,1936158313}, Level=24, isPointer=true}            
+            {name = "⏰️ تقليل وقت البناء", Code = {1113542739,1953722223,1701146707,1114658148,1684826485,1936158313}, Level=24, isPointer=true},
+            {name = "⏰️ تقليل وقت الزراعة", Code = {1599099692,1936682818,1701860212,1884644453,1987207496,7631717}},
+            {name = "⏰️ تقليل وقت رجوع الطائرة", Code = {1599099684,1936682818,1701860212,1884644453,7498049,0}},
+            {name = "⏰️ تقليل وقت انتاج مزارع الحيوانات", Code = {1599099688,1936682818,1701860212,1884644453,1836212550,115}}
         }
     },
     
@@ -3102,6 +3106,7 @@ function applyResource(item, sectionIndex, currentChoice)
     if item.name == "⏰ معزز ديناميت بوقت (معزز خارجي)"
     or item.name == "⏰ معزز متفجر خط بوقت(معزز خارجي)"
     or item.name == "⏰ معزز كرة ديسكو بوقت(معزز خارجي)" 
+    or item.name == "❤️ قلوب المطابقة بوقت" 
     or item.name == "✌🏻 المضاعف الاصفر( ×2)" then
 
     promptMessage = [[
@@ -3115,14 +3120,17 @@ function applyResource(item, sectionIndex, currentChoice)
     if item.name == "🏕️ زيادة حجم الشونة المؤقت" then
         promptMessage = [[ اكتب عدد اكتر من سعة الشونة عندك ]]
     end
-    if item.name == "??️ تسريع وقت البناء" then
+    if item.name == "⏰️ تقليل وقت البناء"
+    or item.name == "⏰️ تقليل وقت الزراعة"
+    or item.name == "⏰️ تقليل وقت انتاج مزارع الحيوانات"
+    or item.name == "⏰️ تقليل وقت رجوع الطائرة"then
     promptMessage = [[
-⏱️ اكتب نسبة تقليل وقت البناء التي تريدها (%)                                      
+⏱️ اكتب نسبة تقليل الوقت التي تريدها (%)                                      
 
 📌 أمثلة:                                         
-• 100 = إنهاء وقت البناء بالكامل                                         
-• 50 = تقليل وقت البناء إلى النصف                                         
-• 25 = تقليل وقت البناء بنسبة 25%                                         
+• 100 = إنهاء الوقت بالكامل ماعدا وقت الطائرة اكتب 99                                         
+• 50 =  تقليل الوقت إلى النصف                                         
+• 25 = تقليل الوقت بنسبة 25%                                         
 ]]
     end
  
@@ -3151,7 +3159,7 @@ else
 end
 
     if unique_cachedGiftResults == nil then
-        gg.toast("🇰 🇦 🇷 🇪 🇪 🇲")
+        gg.toast("🇦 🇭 🇲 🇪 🇩")
         gg.clearResults()
         gg.searchNumber("65537~65545;1970225964;5;29::457", 4)
         gg.refineNumber("29", 4)
@@ -3231,7 +3239,6 @@ end
     saveState("RES_SUB_MENU", tostring(sectionIndex) .. "|" .. tostring(currentChoice))
     gg.setVisible(false)
 end
-
 
 function applyDevelop(choice)
     if choice == 2 then
@@ -3528,7 +3535,6 @@ function applyRequest(item, currentChoice)
         gg.clearResults()
         gg.searchNumber("1801519104;49::13", gg.TYPE_DWORD, false, gg.SIGN_EQUAL, 0, -1)
         gg.refineNumber("49", gg.TYPE_DWORD, false, gg.SIGN_EQUAL, 0, -1)
-
         cachedTrainResults = gg.getResults(100)
 
         if #cachedTrainResults == 0 then
@@ -3539,51 +3545,27 @@ function applyRequest(item, currentChoice)
     end
 
     local res = cachedTrainResults
+    local productMsg = item.name == "تاج" and "👑 أدخل عدد التاج:" or "أدخل عدد منتج الطلب:"
 
-    local productMsg = "أدخل عدد منتج الطلب:"
-
-    if item.name == "تاج" then
-        productMsg = "👑 أدخل عدد منتج الطلب\n(أقصى عدد هو 10) (1-10):"
-    end
-
-    -- إدخال عدد المنتج
-    local input = gg.prompt(
-        {productMsg},
-        {"1"},
-        {"number"}
-    )
-
-    if not input then
-        return
-    end
+    local input = gg.prompt({productMsg}, {"1"}, {"number"})
+    if not input then return end
 
     local userVal = tonumber(input[1])
-
-    if item.name == "تاج" then
-        if userVal < 1 or userVal > 10 then
-            gg.alert("❌ عند اختيار التاج يجب أن يكون العدد بين 1 و10 فقط.")
-            return
-        end
-    end
-
-    -- اختيار القطارات
-    local choice = gg.multiChoice(
-        {
-            "🚂 القطار الأول",
-            "🚂 القطار الثاني",
-            "🚂 القطار الثالث",
-            "🚂 جميع القطارات"
-        },
-        nil,
-        "اختر القطار أو القطارات التي تريد تعديل الطلب فيها"
-    )
-
-    if not choice then
+    if not userVal or userVal < 1 then
+        gg.alert("❌ يجب إدخال رقم صحيح أكبر من صفر.")
         return
     end
 
-    local indexes = {}
+    local choice = gg.multiChoice({
+        "🚂 القطار الأول",
+        "🚂 القطار الثاني",
+        "🚂 القطار الثالث",
+        "🚂 جميع القطارات"
+    }, nil, "اختر القطار أو القطارات التي تريد تعديل الطلب فيها")
 
+    if not choice then return end
+
+    local indexes = {}
     if choice[4] then
         indexes = {1, 2, 3}
     else
@@ -3606,20 +3588,12 @@ function applyRequest(item, currentChoice)
 
     local function addBaseValues(base, uVal)
         for i = 0, 11 do
-            table.insert(t, {
-                address = base + 232 + (i * 4),
-                value = 0,
-                flags = gg.TYPE_DWORD,
-                freeze = true
-            })
+            table.insert(t, {address = base + 232 + i * 4, value = 0, flags = gg.TYPE_DWORD, freeze = true})
         end
 
-        table.insert(t, {address = base, value = item.Code[1], flags = gg.TYPE_DWORD, freeze = true})
-        table.insert(t, {address = base + 4, value = item.Code[2], flags = gg.TYPE_DWORD, freeze = true})
-        table.insert(t, {address = base + 8, value = item.Code[3], flags = gg.TYPE_DWORD, freeze = true})
-        table.insert(t, {address = base + 12, value = item.Code[4], flags = gg.TYPE_DWORD, freeze = true})
-        table.insert(t, {address = base + 16, value = item.Code[5], flags = gg.TYPE_DWORD, freeze = true})
-        table.insert(t, {address = base + 20, value = item.Code[6], flags = gg.TYPE_DWORD, freeze = true})
+        for i = 1, 6 do
+            table.insert(t, {address = base + (i - 1) * 4, value = item.Code[i], flags = gg.TYPE_DWORD, freeze = true})
+        end
 
         table.insert(t, {address = base + 24, value = 0, flags = gg.TYPE_DWORD, freeze = true})
         table.insert(t, {address = base + 28, value = uVal, flags = gg.TYPE_DWORD, freeze = true})
@@ -3627,42 +3601,27 @@ function applyRequest(item, currentChoice)
     end
 
     local function addZeroBlock(base)
-        local addr = base + 304
-
         for i = 0, 40 do
-            table.insert(t, {
-                address = addr + (i * 4),
-                value = 0,
-                flags = gg.TYPE_DWORD,
-                freeze = true
-            })
+            table.insert(t, {address = base + 304 + i * 4, value = 0, flags = gg.TYPE_DWORD, freeze = true})
         end
     end
 
     for _, i in ipairs(indexes) do
-        local v = res[i]
+        local base = res[i].address - 0x15C
 
-        local base1 = v.address - 0x15C
-        local base2 = base1 - 0x130
-        local base3 = base2 - 0x130
-        local base4 = base3 - 0x130
-        local base5 = base4 - 0x130
+        for j = 1, 5 do
+            addBaseValues(base, userVal)
+            base = base - 0x130
+        end
 
-        addBaseValues(base1, userVal)
-        addBaseValues(base2, userVal)
-        addBaseValues(base3, userVal)
-        addBaseValues(base4, userVal)
-        addBaseValues(base5, userVal)
-        addZeroBlock(base1)
+        addZeroBlock(res[i].address - 0x15C)
     end
 
     gg.setValues(t)
 
     local freezeList = {}
     for _, v in ipairs(t) do
-        if v.freeze then
-            table.insert(freezeList, v)
-        end
+        if v.freeze then table.insert(freezeList, v) end
     end
 
     gg.addListItems(freezeList)
@@ -3671,6 +3630,7 @@ function applyRequest(item, currentChoice)
     gg.toast("✅ تم تعديل طلب " .. item.name .. " بنجاح")
     gg.setVisible(false)
 end
+
 
 function applyFreezeClover()
     gg.toast("🇰 🇦 🇷 🇪 🇪 🇲")
